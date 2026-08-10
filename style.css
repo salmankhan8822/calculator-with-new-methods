@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap');
 
 *{
@@ -61,4 +62,243 @@ button{
 
 .operator{
     color: #6dee0a;
+=======
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+/* Main background */
+.calculator-page {
+  background:
+    radial-gradient(circle at top left, rgba(99, 102, 241, 0.35), transparent 35%),
+    radial-gradient(circle at bottom right, rgba(14, 165, 233, 0.3), transparent 35%),
+    #0f172a;
+}
+
+/* Calculator card */
+.calculator-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 28px;
+  border-radius: 28px;
+
+  background: rgba(15, 23, 42, 0.95);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  box-shadow:
+    0 25px 70px rgba(0, 0, 0, 0.45),
+    inset 0 1px 1px rgba(255, 255, 255, 0.05);
+
+  backdrop-filter: blur(20px);
+}
+
+/* Header */
+.calculator-header {
+  margin-bottom: 22px;
+}
+
+.calculator-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 55px;
+  height: 55px;
+
+  margin-bottom: 10px;
+
+  border-radius: 16px;
+
+  background: linear-gradient(135deg, #6366f1, #06b6d4);
+
+  font-size: 25px;
+
+  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.3);
+}
+
+.calculator-header h1 {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.calculator-header p {
+  color: #94a3b8;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* Display */
+.display-wrapper {
+  margin-bottom: 18px;
+}
+
+#inputBox {
+  width: 100%;
+  height: 90px;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+
+  background: #020617;
+
+  color: #ffffff;
+
+  font-size: clamp(28px, 8vw, 42px);
+  font-weight: 600;
+
+  text-align: right;
+
+  padding: 15px 20px;
+
+  box-shadow:
+    inset 0 4px 15px rgba(0, 0, 0, 0.35);
+
+  outline: none;
+}
+
+#inputBox::placeholder {
+  color: #64748b;
+}
+
+/* Remove Bootstrap focus style */
+#inputBox:focus {
+  background: #020617;
+  color: #ffffff;
+  border-color: rgba(99, 102, 241, 0.5);
+  box-shadow: inset 0 4px 15px rgba(0, 0, 0, 0.35);
+}
+
+/* Calculator buttons */
+.calc-btn {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+
+  border: none;
+  border-radius: 16px;
+
+  background: #1e293b;
+  color: #f8fafc;
+
+  font-size: 19px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.15s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.calc-btn:hover {
+  background: #334155;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+.calc-btn:active {
+  transform: scale(0.94);
+}
+
+/* Operators */
+.operator-btn {
+  background: rgba(99, 102, 241, 0.18);
+  color: #a5b4fc;
+}
+
+.operator-btn:hover {
+  background: rgba(99, 102, 241, 0.3);
+}
+
+/* Action buttons */
+.action-btn {
+  background: #334155;
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.action-btn:hover {
+  background: #475569;
+}
+
+/* Equal button */
+.equal-btn {
+  background: linear-gradient(135deg, #6366f1, #06b6d4);
+  color: #ffffff;
+
+  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.25);
+}
+
+.equal-btn:hover {
+  background: linear-gradient(135deg, #5558e8, #0891b2);
+
+  box-shadow: 0 12px 25px rgba(99, 102, 241, 0.35);
+}
+
+/* Footer */
+.calculator-footer {
+  text-align: center;
+  margin-top: 22px;
+}
+
+.calculator-footer small {
+  color: #64748b;
+  font-size: 10px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .calculator-card {
+    max-width: 400px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .calculator-card {
+    padding: 20px;
+    border-radius: 22px;
+  }
+
+  .calculator-header h1 {
+    font-size: 24px;
+  }
+
+  #inputBox {
+    height: 80px;
+  }
+
+  .calc-btn {
+    border-radius: 14px;
+    font-size: 17px;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 375px) {
+  .calculator-card {
+    padding: 16px;
+  }
+
+  .calc-btn {
+    border-radius: 12px;
+    font-size: 15px;
+  }
+
+  #inputBox {
+    height: 70px;
+    padding: 10px 14px;
+  }
+>>>>>>> 8979ecc (add more functionalities)
 }
