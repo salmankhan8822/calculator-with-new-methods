@@ -1,17 +1,43 @@
-# calculator-with-new-methods
+# 🧮 Modern Calculator
 
-A simple and user-friendly calculator built with **HTML, CSS, and JavaScript**.  
-This project is designed to perform basic arithmetic operations such as addition, subtraction, multiplication, and division with a clean and responsive interface.
+A modern, responsive calculator built with **HTML, CSS, JavaScript, and Bootstrap 5**.
 
----
+This project provides a clean calculator interface with basic arithmetic operations, keyboard support, responsive design, and a modern dark UI.
+
+Live Demo
+https://simple-calculator-project-umber.vercel.app/
 
 ## 🚀 Features
-- Perform basic arithmetic operations:  
-  ➕ Addition  
-  ➖ Subtraction  
-  ✖️ Multiplication  
-  ➗ Division  
 
-- Responsive design – works on desktop and mobile.  
-- Clear and reset functionality.  
-- Error handling for invalid inputs (e.g., division by zero).  
+- ✨ Modern and professional UI
+- 📱 Fully responsive design
+- 🖥️ Works on desktop, tablet, and mobile
+- ➕ Addition
+- ➖ Subtraction
+- ✖️ Multiplication
+- ➗ Division
+- 📊 Percentage calculation
+- 🔢 Decimal number support
+- 🗑️ Clear (`AC`) functionality
+- ⌫ Delete (`DEL`) functionality
+- ⌨️ Keyboard support
+- ⚡ Interactive button animations
+- 🎨 Modern dark-theme interface
+- 📐 Bootstrap 5 responsive grid
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (ES6)
+- Bootstrap 5
+- Google Fonts
+
+## 📂 Project Structure
+
+```text
+Calculator/
+│
+├── index.html
+├── style.css
+└── script.js
